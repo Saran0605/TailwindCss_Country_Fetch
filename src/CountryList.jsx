@@ -12,20 +12,17 @@ function CountryList({ flags, name, currency, timezones }) {
     <div className="font-sans">
       <div className="flex flex-col sm:flex-row sm:items-center gap-5 w-[90%] max-w-[620px] border border-gray-300 rounded-md shadow-sm mx-auto mb-5 p-5">
         
-        {/* Flag */}
         <img
           src={flags}
           alt=""
           className="w-[120px] h-[80px] sm:w-[150px] sm:h-[120px] object-contain mx-auto sm:mx-0"
         />
 
-        {/* Text + Buttons */}
         <div className="flex-1 text-center sm:text-left">
           <h2 className="text-lg font-semibold mb-1">{name}</h2>
           <p className="text-gray-700">Currency : {currency}</p>
           <p className="text-gray-700">Current date and time : {timezones}</p>
 
-          {/* Buttons */}
           <div className="flex flex-col sm:flex-row gap-3 mt-3">
             <button
               type="button"
